@@ -1,5 +1,5 @@
 variable "git" {
-  description = "Identifier to be used on all resources"
+  description = "Identifier to be used on all resources "
   type        = string
 }
 
@@ -43,7 +43,7 @@ variable "ssl_policy" {
 }
 
 variable "log_retention" {
-  description = "Retention period in days for both ALB and container logs"
+  description = "Retention period in days for both ALB and container logs in CloudWatch"
   type        = number
   default     = 90
 }
